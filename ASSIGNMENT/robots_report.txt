@@ -1,0 +1,4 @@
+https://books.toscrape.com | 404 | / | True
+https://books.toscrape.com | 404 | /catalogue/ | True
+https://quotes.toscrape.com | 404 | / | True
+https://quotes.toscrape.com | 404 | /catalogue/ | True

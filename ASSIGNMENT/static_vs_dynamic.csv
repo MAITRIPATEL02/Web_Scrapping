@@ -1,0 +1,3 @@
+url,http_status,bytes,quote_blocks
+https://quotes.toscrape.com/,200,11064,10
+https://quotes.toscrape.com/js/,200,5808,0
